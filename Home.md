@@ -6,7 +6,8 @@ How to use, refer to [README](https://github.com/nomad-cr/bfx-hf-node/blob/maste
 
 If you will register with Digital Ocean, will appreciate for [referral](https://m.do.co/c/c7b937c64b8e).
 
-Etherium / tokens dust: `0x6FeEcAec683A4dC579151AAf37489d34eb229D17`
-Bitcoin dust: `1FGPahCjhpr5o4gy9jnXJy6ARGCn5SCPoj`
-BCash dust: `qzw84kve3u227s73neykezun5kyknm5tjgg4x6aasu`
+Team tips:
+* Etherium / tokens dust: `0x6FeEcAec683A4dC579151AAf37489d34eb229D17`
+* Bitcoin dust: `1FGPahCjhpr5o4gy9jnXJy6ARGCn5SCPoj`
+* BCash dust: `qzw84kve3u227s73neykezun5kyknm5tjgg4x6aasu`
 
